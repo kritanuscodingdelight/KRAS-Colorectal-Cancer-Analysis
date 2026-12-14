@@ -1,0 +1,13 @@
+,Mutated,Non-mutated
+Patients,218,316
+Age (mean ± SD),66.41 ± 12.67,65.31 ± 13.18
+Median age,68.0,67.0
+Median observed survival (months),22.42167209,20.9751126
+Sex: Male,117 (53.7%),160 (50.6%)
+Sex: Female,100 (45.9%),155 (49.1%)
+Sex: Missing,1 (0.5%),1 (0.3%)
+Stage: II,82 (37.6%),119 (37.7%)
+Stage: III,55 (25.2%),96 (30.4%)
+Stage: I,39 (17.9%),56 (17.7%)
+Stage: IV,34 (15.6%),39 (12.3%)
+Stage: Missing,8 (3.7%),6 (1.9%)
